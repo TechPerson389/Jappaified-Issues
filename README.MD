@@ -1,1 +1,1 @@
-Just go to the issues page and report any issues or suggestions you have for this resource/texture pack.
+When reporting an issue, make sure you report what version of the pack you are using and what version of Minecraft you're using it on if the version of the pack supports more than one Minecraft version.
